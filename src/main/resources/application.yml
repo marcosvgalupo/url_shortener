@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: shorten.me
+  datasource:
+    url: jdbc:postgresql://localhost:5000/shortener
+    username: shortener
+    password: shortener
+  jpa:
+    hibernate:
+      ddl-auto: none
+
+
+server:
+  servlet:
+    context-path: /api
+
+
+
+#logging:
+  #level:
+    #org.springframework.boot.autoconfigure.jdbc: DEBUG
+    #com.zaxxer.hikari: DEBUG

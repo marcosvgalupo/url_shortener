@@ -1,0 +1,12 @@
+target/
+.idea
+
+# Banco de dados (volume docker)
+postgres-data/
+postgre-data/
+pgdata/
+init.sql/
+
+# Arquivo temporário
+*.log
+*.db
